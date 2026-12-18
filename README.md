@@ -8,6 +8,12 @@
 
 A short, hand-controlled journey through 2026. Walk in either direction, linger under a tree, or sit at the edge of the year. The last leap is yours to make.
 
+## 创作说明 · Vibe Coding
+
+《跨年》是一款通过 **Vibe Coding** 创作的交互式网页作品。Treeslin22 负责创意构思、视觉方向和交互设计，代码由 OpenAI Codex 生成。
+
+*Across the Year* is a **vibe-coded** interactive web experience. Treeslin22 shaped the concept, visual direction, and interaction design. OpenAI Codex generated the code.
+
 ## 怎么玩
 
 推荐手机竖屏体验。首次操作后开启声音，右上角可以静音。
